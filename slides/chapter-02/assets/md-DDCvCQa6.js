@@ -1,0 +1,9 @@
+import{L as e,T as t,Y as n,_ as r,b as i,g as a,gt as o,mt as s,x as c}from"./modules/shiki-LALC7dEw.js";import{nt as l,rt as u}from"./index-CEhC3x1L.js";import{t as d}from"./slidev/CodeBlockWrapper-Csr4FzNy.js";import{t as f}from"./slidev/default-DGnAfymv.js";var p={__name:`chapter-02.md__slidev_25`,setup(p){let{$slidev:m,$nav:h,$clicksContext:g,$clicks:_,$page:v,$renderContext:y,$frontmatter:b}=u();return g.setup(),(u,p)=>{let m=d;return e(),r(f,o(t(s(l)(s(b),24))),{default:n(()=>[p[1]||=a(`h1`,null,`Checkpoint kode`,-1),c(m,{title:``,ranges:[]},{default:n(()=>[...p[0]||=[a(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[a(`code`,{class:`language-txt`},[a(`span`,{class:`line`},[a(`span`,null,`Sesi 1:`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`  - Main.java bisa compile dan run`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`  - variable, conditional, loop, method dipakai di program roadmap`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`Sesi 2:`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`  - Order tersimpan dalam List`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`  - customer unik tersimpan dalam Set`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`  - total per customer tersimpan dalam Map`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`  - minimal 1 stream dipakai untuk filter atau map`)])])],-1)]]),_:1}),p[2]||=a(`div`,{class:`callout`},`Yang disimpan bukan catatan panjang, tapi program kecil yang bisa dijalankan ulang.`,-1)]),_:1},16)}}};export{p as default};
