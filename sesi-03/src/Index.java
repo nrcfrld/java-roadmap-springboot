@@ -28,7 +28,6 @@ public class Index {
         }
 
         System.out.println("\nData List Order :");
-
         for(Order order : orderService.getOrders()) {
             System.out.println("id : " + order.id + ", amount : " + order.amount + ", invoice_number : " + order.invoice_number + ", email : " + order.email);
         }
